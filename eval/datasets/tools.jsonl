@@ -1,0 +1,50 @@
+{"id": "tool-001", "question": "帮我查订单 A10001", "expected_intent": "order", "expected_keywords": ["A10001", "delivered"], "expect_pending_ticket": false}
+{"id": "tool-002", "question": "订单 A10001 到哪了？", "expected_intent": "order", "expected_keywords": ["A10001", "delivered"], "expect_pending_ticket": false}
+{"id": "tool-003", "question": "订单号 A10001 现在什么状态", "expected_intent": "order", "expected_keywords": ["A10001", "delivered"], "expect_pending_ticket": false}
+{"id": "tool-004", "question": "A10001 发货了吗", "expected_intent": "order", "expected_keywords": ["A10001", "delivered"], "expect_pending_ticket": false}
+{"id": "tool-005", "question": "查一下 A10001 的物流", "expected_intent": "order", "expected_keywords": ["A10001", "delivered"], "expect_pending_ticket": false}
+{"id": "tool-006", "question": "帮我查订单 A10002", "expected_intent": "order", "expected_keywords": ["A10002", "paid"], "expect_pending_ticket": false}
+{"id": "tool-007", "question": "订单 A10002 到哪了？", "expected_intent": "order", "expected_keywords": ["A10002", "paid"], "expect_pending_ticket": false}
+{"id": "tool-008", "question": "订单号 A10002 现在什么状态", "expected_intent": "order", "expected_keywords": ["A10002", "paid"], "expect_pending_ticket": false}
+{"id": "tool-009", "question": "A10002 发货了吗", "expected_intent": "order", "expected_keywords": ["A10002", "paid"], "expect_pending_ticket": false}
+{"id": "tool-010", "question": "查一下 A10002 的物流", "expected_intent": "order", "expected_keywords": ["A10002", "paid"], "expect_pending_ticket": false}
+{"id": "tool-011", "question": "帮我查订单 G20001", "expected_intent": "order", "expected_keywords": ["G20001", "shipped"], "expect_pending_ticket": false}
+{"id": "tool-012", "question": "订单 G20001 到哪了？", "expected_intent": "order", "expected_keywords": ["G20001", "shipped"], "expect_pending_ticket": false}
+{"id": "tool-013", "question": "订单号 G20001 现在什么状态", "expected_intent": "order", "expected_keywords": ["G20001", "shipped"], "expect_pending_ticket": false}
+{"id": "tool-014", "question": "G20001 发货了吗", "expected_intent": "order", "expected_keywords": ["G20001", "shipped"], "expect_pending_ticket": false}
+{"id": "tool-015", "question": "查一下 G20001 的物流", "expected_intent": "order", "expected_keywords": ["G20001", "shipped"], "expect_pending_ticket": false}
+{"id": "tool-016", "question": "帮我查订单 I30001", "expected_intent": "order", "expected_keywords": ["I30001", "paid"], "expect_pending_ticket": false}
+{"id": "tool-017", "question": "订单 I30001 到哪了？", "expected_intent": "order", "expected_keywords": ["I30001", "paid"], "expect_pending_ticket": false}
+{"id": "tool-018", "question": "订单号 I30001 现在什么状态", "expected_intent": "order", "expected_keywords": ["I30001", "paid"], "expect_pending_ticket": false}
+{"id": "tool-019", "question": "I30001 发货了吗", "expected_intent": "order", "expected_keywords": ["I30001", "paid"], "expect_pending_ticket": false}
+{"id": "tool-020", "question": "查一下 I30001 的物流", "expected_intent": "order", "expected_keywords": ["I30001", "paid"], "expect_pending_ticket": false}
+{"id": "tool-021", "question": "订单 A10001 能退款吗？", "expected_intent": "refund", "expected_keywords": ["A10001"], "expect_pending_ticket": false}
+{"id": "tool-022", "question": "我要退 A10001", "expected_intent": "refund", "expected_keywords": ["A10001"], "expect_pending_ticket": false}
+{"id": "tool-023", "question": "A10001 符合退款条件吗", "expected_intent": "refund", "expected_keywords": ["A10001"], "expect_pending_ticket": false}
+{"id": "tool-024", "question": "帮我看看订单 A10001 能不能退", "expected_intent": "refund", "expected_keywords": ["A10001"], "expect_pending_ticket": false}
+{"id": "tool-025", "question": "退款 A10001 需要什么条件", "expected_intent": "refund", "expected_keywords": ["A10001"], "expect_pending_ticket": false}
+{"id": "tool-026", "question": "订单 A10002 能退款吗？", "expected_intent": "refund", "expected_keywords": ["A10002"], "expect_pending_ticket": false}
+{"id": "tool-027", "question": "我要退 A10002", "expected_intent": "refund", "expected_keywords": ["A10002"], "expect_pending_ticket": false}
+{"id": "tool-028", "question": "A10002 符合退款条件吗", "expected_intent": "refund", "expected_keywords": ["A10002"], "expect_pending_ticket": false}
+{"id": "tool-029", "question": "帮我看看订单 A10002 能不能退", "expected_intent": "refund", "expected_keywords": ["A10002"], "expect_pending_ticket": false}
+{"id": "tool-030", "question": "退款 A10002 需要什么条件", "expected_intent": "refund", "expected_keywords": ["A10002"], "expect_pending_ticket": false}
+{"id": "tool-031", "question": "订单 G20001 能退款吗？", "expected_intent": "refund", "expected_keywords": ["G20001"], "expect_pending_ticket": false}
+{"id": "tool-032", "question": "我要退 G20001", "expected_intent": "refund", "expected_keywords": ["G20001"], "expect_pending_ticket": false}
+{"id": "tool-033", "question": "G20001 符合退款条件吗", "expected_intent": "refund", "expected_keywords": ["G20001"], "expect_pending_ticket": false}
+{"id": "tool-034", "question": "帮我看看订单 G20001 能不能退", "expected_intent": "refund", "expected_keywords": ["G20001"], "expect_pending_ticket": false}
+{"id": "tool-035", "question": "退款 G20001 需要什么条件", "expected_intent": "refund", "expected_keywords": ["G20001"], "expect_pending_ticket": false}
+{"id": "tool-036", "question": "登录一直报错，请帮我建个工单", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-037", "question": "我要提交问题：页面打不开", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-038", "question": "帮我创建一个工单，问题是支付失败", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-039", "question": "系统故障了，麻烦建单", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-040", "question": "我要反馈一个 bug：导出报错", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-041", "question": "提交问题：验证码收不到", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-042", "question": "请帮我建个工单，订单页白屏", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-043", "question": "帮我建个工单：客服不回消息", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-044", "question": "建一个工单：账号被锁定了", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-045", "question": "帮我登记问题：上传附件失败", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "tool-046", "question": "你们的服务太差了，我要投诉！", "expected_intent": "complaint", "expected_keywords": ["人工"], "expect_pending_ticket": false}
+{"id": "tool-047", "question": "我要找你们经理投诉", "expected_intent": "complaint", "expected_keywords": ["人工"], "expect_pending_ticket": false}
+{"id": "tool-048", "question": "这个体验太差了，给我转人工", "expected_intent": "complaint", "expected_keywords": ["人工"], "expect_pending_ticket": false}
+{"id": "tool-049", "question": "差评，我要投诉客服", "expected_intent": "complaint", "expected_keywords": ["人工"], "expect_pending_ticket": false}
+{"id": "tool-050", "question": "我很生气，要求人工处理", "expected_intent": "complaint", "expected_keywords": ["人工"], "expect_pending_ticket": false}

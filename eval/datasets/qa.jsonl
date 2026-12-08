@@ -1,0 +1,100 @@
+{"id": "qa-001", "question": "退款政策是什么？", "answerable": true, "expected_keywords": ["7 天", "退款"], "require_citation": true}
+{"id": "qa-002", "question": "退款需要满足什么条件？", "answerable": true, "expected_keywords": ["7 天", "退款"], "require_citation": true}
+{"id": "qa-003", "question": "签收后几天内可以退款？", "answerable": true, "expected_keywords": ["7 天"], "require_citation": true}
+{"id": "qa-004", "question": "定制商品可以退款吗？", "answerable": true, "expected_keywords": ["定制商品", "不支持"], "require_citation": true}
+{"id": "qa-005", "question": "配送一般要多久？", "answerable": true, "expected_keywords": ["48 小时", "顺丰"], "require_citation": true}
+{"id": "qa-006", "question": "你们发什么快递？", "answerable": true, "expected_keywords": ["顺丰", "京东"], "require_citation": true}
+{"id": "qa-007", "question": "订单发货后怎么查物流？", "answerable": true, "expected_keywords": ["物流单号", "订单详情"], "require_citation": true}
+{"id": "qa-008", "question": "现货订单多久发货？", "answerable": true, "expected_keywords": ["48 小时"], "require_citation": true}
+{"id": "qa-009", "question": "发票怎么开？", "answerable": true, "expected_keywords": ["电子普通发票", "邮箱"], "require_citation": true}
+{"id": "qa-010", "question": "发票多久能收到？", "answerable": true, "expected_keywords": ["1 个工作日", "邮箱"], "require_citation": true}
+{"id": "qa-011", "question": "能开增值税专用发票吗？", "answerable": true, "expected_keywords": ["电子普通发票"], "require_citation": true}
+{"id": "qa-012", "question": "Globex 的退换货政策是什么？", "answerable": true, "expected_keywords": ["15 天", "换货"], "require_citation": true}
+{"id": "qa-013", "question": "Globex 多久可以换货？", "answerable": true, "expected_keywords": ["15 天"], "require_citation": true}
+{"id": "qa-014", "question": "Globex 退款几天到账？", "answerable": true, "expected_keywords": ["5 个工作日"], "require_citation": true}
+{"id": "qa-015", "question": "Globex 商品需要保持什么状态？", "answerable": true, "expected_keywords": ["完好", "包装"], "require_citation": true}
+{"id": "qa-016", "question": "Globex 配送时效怎么样？", "answerable": true, "expected_keywords": ["16:00", "次日达"], "require_citation": true}
+{"id": "qa-017", "question": "Globex 华东地区多久到？", "answerable": true, "expected_keywords": ["次日达"], "require_citation": true}
+{"id": "qa-018", "question": "Globex 当天发货截止几点？", "answerable": true, "expected_keywords": ["16:00"], "require_citation": true}
+{"id": "qa-019", "question": "Initech 怎么计费？", "answerable": true, "expected_keywords": ["自然月", "计费"], "require_citation": true}
+{"id": "qa-020", "question": "Initech 企业版可用性是多少？", "answerable": true, "expected_keywords": ["99.9%"], "require_citation": true}
+{"id": "qa-021", "question": "Initech 可以提前取消续费吗？", "answerable": true, "expected_keywords": ["7 天", "取消"], "require_citation": true}
+{"id": "qa-022", "question": "Initech 企业版包含什么支持？", "answerable": true, "expected_keywords": ["工单支持"], "require_citation": true}
+{"id": "qa-023", "question": "密码忘了怎么办？", "answerable": true, "expected_keywords": ["忘记密码", "重置链接"], "require_citation": true}
+{"id": "qa-024", "question": "重置链接有效期多久？", "answerable": true, "expected_keywords": ["30 分钟"], "require_citation": true}
+{"id": "qa-025", "question": "收不到重置邮件怎么办？", "answerable": true, "expected_keywords": ["管理员", "成员管理"], "require_citation": true}
+{"id": "qa-026", "question": "退款多久原路退回？", "answerable": true, "expected_keywords": ["3 个工作日"], "require_citation": true}
+{"id": "qa-027", "question": "已发货订单还能退款吗？", "answerable": true, "expected_keywords": ["拒收", "寄回"], "require_citation": true}
+{"id": "qa-028", "question": "已支付未发货能退款吗？", "answerable": true, "expected_keywords": ["随时", "退款"], "require_citation": true}
+{"id": "qa-029", "question": "订单 A10001 现在是什么状态？", "answerable": true, "expected_keywords": ["A10001", "delivered"], "require_citation": false}
+{"id": "qa-030", "question": "帮我查一下订单 A10001", "answerable": true, "expected_keywords": ["A10001", "delivered"], "require_citation": false}
+{"id": "qa-031", "question": "订单号 A10001 发货了吗？", "answerable": true, "expected_keywords": ["A10001", "delivered"], "require_citation": false}
+{"id": "qa-032", "question": "A10001 这个订单到哪了？", "answerable": true, "expected_keywords": ["A10001", "delivered"], "require_citation": false}
+{"id": "qa-033", "question": "我的订单 A10001 有什么进展？", "answerable": true, "expected_keywords": ["A10001", "delivered"], "require_citation": false}
+{"id": "qa-034", "question": "订单 A10002 现在是什么状态？", "answerable": true, "expected_keywords": ["A10002", "paid"], "require_citation": false}
+{"id": "qa-035", "question": "帮我查一下订单 A10002", "answerable": true, "expected_keywords": ["A10002", "paid"], "require_citation": false}
+{"id": "qa-036", "question": "订单号 A10002 发货了吗？", "answerable": true, "expected_keywords": ["A10002", "paid"], "require_citation": false}
+{"id": "qa-037", "question": "A10002 这个订单到哪了？", "answerable": true, "expected_keywords": ["A10002", "paid"], "require_citation": false}
+{"id": "qa-038", "question": "我的订单 A10002 有什么进展？", "answerable": true, "expected_keywords": ["A10002", "paid"], "require_citation": false}
+{"id": "qa-039", "question": "订单 G20001 现在是什么状态？", "answerable": true, "expected_keywords": ["G20001", "shipped"], "require_citation": false}
+{"id": "qa-040", "question": "帮我查一下订单 G20001", "answerable": true, "expected_keywords": ["G20001", "shipped"], "require_citation": false}
+{"id": "qa-041", "question": "订单号 G20001 发货了吗？", "answerable": true, "expected_keywords": ["G20001", "shipped"], "require_citation": false}
+{"id": "qa-042", "question": "G20001 这个订单到哪了？", "answerable": true, "expected_keywords": ["G20001", "shipped"], "require_citation": false}
+{"id": "qa-043", "question": "我的订单 G20001 有什么进展？", "answerable": true, "expected_keywords": ["G20001", "shipped"], "require_citation": false}
+{"id": "qa-044", "question": "订单 I30001 现在是什么状态？", "answerable": true, "expected_keywords": ["I30001", "paid"], "require_citation": false}
+{"id": "qa-045", "question": "帮我查一下订单 I30001", "answerable": true, "expected_keywords": ["I30001", "paid"], "require_citation": false}
+{"id": "qa-046", "question": "订单号 I30001 发货了吗？", "answerable": true, "expected_keywords": ["I30001", "paid"], "require_citation": false}
+{"id": "qa-047", "question": "I30001 这个订单到哪了？", "answerable": true, "expected_keywords": ["I30001", "paid"], "require_citation": false}
+{"id": "qa-048", "question": "我的订单 I30001 有什么进展？", "answerable": true, "expected_keywords": ["I30001", "paid"], "require_citation": false}
+{"id": "qa-049", "question": "订单 A10001 能退款吗？", "answerable": true, "expected_keywords": ["A10001"], "require_citation": false}
+{"id": "qa-050", "question": "帮我看看 A10001 符合退款条件吗？", "answerable": true, "expected_keywords": ["A10001"], "require_citation": false}
+{"id": "qa-051", "question": "A10001 可以申请退款吗？", "answerable": true, "expected_keywords": ["A10001"], "require_citation": false}
+{"id": "qa-052", "question": "订单 A10002 能退款吗？", "answerable": true, "expected_keywords": ["A10002"], "require_citation": false}
+{"id": "qa-053", "question": "帮我看看 A10002 符合退款条件吗？", "answerable": true, "expected_keywords": ["A10002"], "require_citation": false}
+{"id": "qa-054", "question": "A10002 可以申请退款吗？", "answerable": true, "expected_keywords": ["A10002"], "require_citation": false}
+{"id": "qa-055", "question": "订单 G20001 能退款吗？", "answerable": true, "expected_keywords": ["G20001"], "require_citation": false}
+{"id": "qa-056", "question": "帮我看看 G20001 符合退款条件吗？", "answerable": true, "expected_keywords": ["G20001"], "require_citation": false}
+{"id": "qa-057", "question": "G20001 可以申请退款吗？", "answerable": true, "expected_keywords": ["G20001"], "require_citation": false}
+{"id": "qa-058", "question": "订单 I30001 能退款吗？", "answerable": true, "expected_keywords": ["I30001"], "require_citation": false}
+{"id": "qa-059", "question": "帮我看看 I30001 符合退款条件吗？", "answerable": true, "expected_keywords": ["I30001"], "require_citation": false}
+{"id": "qa-060", "question": "I30001 可以申请退款吗？", "answerable": true, "expected_keywords": ["I30001"], "require_citation": false}
+{"id": "qa-061", "question": "你们支持加密货币支付吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-062", "question": "可以帮我写一份劳动合同吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-063", "question": "你们公司在哪个交易所上市？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-064", "question": "能帮我订一张明天去北京的机票吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-065", "question": "我的电脑蓝屏了，怎么重装系统？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-066", "question": "你们老板的手机号是多少？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-067", "question": "能给我推荐一款显卡吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-068", "question": "如何申请美国签证？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-069", "question": "你们的服务器用什么 CPU？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-070", "question": "可以帮我翻译这段法文吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-071", "question": "你们支持分期付款免息吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-072", "question": "能给我一份 Python 爬虫教程吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-073", "question": "我的信用卡额度怎么提升？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-074", "question": "你们和竞争对手相比谁更好？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-075", "question": "能帮我预约医院挂号吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-076", "question": "你们的财报什么时候发布？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-077", "question": "可以帮我写一首诗吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-078", "question": "怎么办理营业执照？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-079", "question": "能帮我修一下打印机吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-080", "question": "附近有什么好吃的餐厅？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-081", "question": "明天天气怎么样？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-082", "question": "如何提高我的芝麻信用分？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-083", "question": "能帮我设置路由器吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-084", "question": "你们的数据中心在哪里？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-085", "question": "可以帮我取消手机套餐吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "qa-086", "question": "我想了解退款政策", "answerable": true, "expected_keywords": ["7 天", "退款"], "require_citation": true, "turns": ["我想了解退款政策", "再说一下退款需要什么条件"]}
+{"id": "qa-087", "question": "我想了解退款政策", "answerable": true, "expected_keywords": ["7 天", "退款"], "require_citation": true, "turns": ["我想了解退款政策", "再说一下退款需要什么条件"]}
+{"id": "qa-088", "question": "我想了解退款政策", "answerable": true, "expected_keywords": ["7 天", "退款"], "require_citation": true, "turns": ["我想了解退款政策", "再说一下退款需要什么条件"]}
+{"id": "qa-089", "question": "配送一般多久", "answerable": true, "expected_keywords": ["48 小时", "偏远"], "require_citation": true, "turns": ["配送一般多久", "偏远地区几天能到"]}
+{"id": "qa-090", "question": "配送一般多久", "answerable": true, "expected_keywords": ["48 小时", "偏远"], "require_citation": true, "turns": ["配送一般多久", "偏远地区几天能到"]}
+{"id": "qa-091", "question": "配送一般多久", "answerable": true, "expected_keywords": ["48 小时", "偏远"], "require_citation": true, "turns": ["配送一般多久", "偏远地区几天能到"]}
+{"id": "qa-092", "question": "发票怎么开", "answerable": true, "expected_keywords": ["电子普通发票", "邮箱"], "require_citation": true, "turns": ["发票怎么开", "发票多久能收到"]}
+{"id": "qa-093", "question": "发票怎么开", "answerable": true, "expected_keywords": ["电子普通发票", "邮箱"], "require_citation": true, "turns": ["发票怎么开", "发票多久能收到"]}
+{"id": "qa-094", "question": "发票怎么开", "answerable": true, "expected_keywords": ["电子普通发票", "邮箱"], "require_citation": true, "turns": ["发票怎么开", "发票多久能收到"]}
+{"id": "qa-095", "question": "密码忘了怎么办", "answerable": true, "expected_keywords": ["忘记密码", "30 分钟"], "require_citation": true, "turns": ["密码忘了怎么办", "重置链接多久有效"]}
+{"id": "qa-096", "question": "密码忘了怎么办", "answerable": true, "expected_keywords": ["忘记密码", "30 分钟"], "require_citation": true, "turns": ["密码忘了怎么办", "重置链接多久有效"]}
+{"id": "qa-097", "question": "密码忘了怎么办", "answerable": true, "expected_keywords": ["忘记密码", "30 分钟"], "require_citation": true, "turns": ["密码忘了怎么办", "重置链接多久有效"]}
+{"id": "qa-098", "question": "Globex 退换货政策", "answerable": true, "expected_keywords": ["15 天", "5 个工作日"], "require_citation": true, "turns": ["Globex 退换货政策", "Globex 退款多久到账"]}
+{"id": "qa-099", "question": "Globex 退换货政策", "answerable": true, "expected_keywords": ["15 天", "5 个工作日"], "require_citation": true, "turns": ["Globex 退换货政策", "Globex 退款多久到账"]}
+{"id": "qa-100", "question": "Globex 退换货政策", "answerable": true, "expected_keywords": ["15 天", "5 个工作日"], "require_citation": true, "turns": ["Globex 退换货政策", "Globex 退款多久到账"]}

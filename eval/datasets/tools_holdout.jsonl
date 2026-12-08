@@ -1,0 +1,5 @@
+{"id": "holdout-tool-001", "split": "holdout", "question": "麻烦看下 A10001 现在是什么状态", "expected_intent": "order", "expected_keywords": ["A10001", "delivered"], "expect_pending_ticket": false}
+{"id": "holdout-tool-002", "split": "holdout", "question": "A10002 付款了还没发货，能退吗", "expected_intent": "refund", "expected_keywords": ["A10002"], "expect_pending_ticket": false}
+{"id": "holdout-tool-003", "split": "holdout", "question": "帮我记录一个故障：登录页打不开", "expected_intent": "ticket", "expected_keywords": ["审核"], "expect_pending_ticket": true}
+{"id": "holdout-tool-004", "split": "holdout", "question": "我要投诉客服", "expected_intent": "complaint", "expected_keywords": ["人工"], "expect_pending_ticket": false}
+{"id": "holdout-tool-005", "split": "holdout", "question": "查 G20001 物流", "expected_intent": "order", "expected_keywords": ["G20001", "shipped"], "expect_pending_ticket": false}

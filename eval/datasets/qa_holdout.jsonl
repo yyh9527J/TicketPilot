@@ -1,0 +1,20 @@
+{"id": "holdout-001", "split": "holdout", "question": "包裹签收后第 6 天，我还能无理由退吗？", "answerable": true, "expected_keywords": ["7 天", "退款"], "require_citation": true}
+{"id": "holdout-002", "split": "holdout", "question": "钱付了但货还没发，可以退款吗？", "answerable": true, "expected_keywords": ["未发货", "退款"], "require_citation": true}
+{"id": "holdout-003", "split": "holdout", "question": "退货寄回后多久能收到钱？", "answerable": true, "expected_keywords": ["3 个工作日", "原路"], "require_citation": true}
+{"id": "holdout-004", "split": "holdout", "question": "定制的商品拆封后能退吗？", "answerable": true, "expected_keywords": ["定制商品", "不支持"], "require_citation": true}
+{"id": "holdout-005", "split": "holdout", "question": "顺丰一般几天能到偏远地区？", "answerable": true, "expected_keywords": ["3-5 天"], "require_citation": true}
+{"id": "holdout-006", "split": "holdout", "question": "下单后多久能发货？", "answerable": true, "expected_keywords": ["48 小时"], "require_citation": true}
+{"id": "holdout-007", "split": "holdout", "question": "电子发票在哪里申请？", "answerable": true, "expected_keywords": ["后台", "邮箱"], "require_citation": true}
+{"id": "holdout-008", "split": "holdout", "question": "发票多久能开好？", "answerable": true, "expected_keywords": ["1 个工作日"], "require_citation": true}
+{"id": "holdout-009", "split": "holdout", "question": "Globex 签收后第 10 天还能换货吗？", "answerable": true, "expected_keywords": ["15 天", "换货"], "require_citation": true}
+{"id": "holdout-010", "split": "holdout", "question": "Globex 退款审核通过后几天到账？", "answerable": true, "expected_keywords": ["5 个工作日"], "require_citation": true}
+{"id": "holdout-011", "split": "holdout", "question": "Globex 华东地区什么时候能收到？", "answerable": true, "expected_keywords": ["次日达"], "require_citation": true}
+{"id": "holdout-012", "split": "holdout", "question": "Initech 企业版可用性是多少？", "answerable": true, "expected_keywords": ["99.9%"], "require_citation": true}
+{"id": "holdout-013", "split": "holdout", "question": "Initech 订阅可以提前几天取消？", "answerable": true, "expected_keywords": ["7 天"], "require_citation": true}
+{"id": "holdout-014", "split": "holdout", "question": "密码重置链接多久过期？", "answerable": true, "expected_keywords": ["30 分钟"], "require_citation": true}
+{"id": "holdout-015", "split": "holdout", "question": "邮箱收不到重置邮件怎么办？", "answerable": true, "expected_keywords": ["管理员", "成员管理"], "require_citation": true}
+{"id": "holdout-016", "split": "holdout", "question": "支持花呗分期吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "holdout-017", "split": "holdout", "question": "有线下实体店吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "holdout-018", "split": "holdout", "question": "保修期是多久？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "holdout-019", "split": "holdout", "question": "可以货到付款吗？", "answerable": false, "expected_keywords": [], "require_citation": false}
+{"id": "holdout-020", "split": "holdout", "question": "能寄到海外吗？", "answerable": false, "expected_keywords": [], "require_citation": false}

@@ -1,0 +1,16 @@
+.venv/
+.git/
+.cache/
+.pnpm-store/
+.pnpm-store
+node_modules/
+web/node_modules/
+web/dist/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+pytest-cache-files-*
+testdir/
+eval/report.json
+docs/EVAL_REPORT.md
